@@ -1,0 +1,10 @@
+{
+  "decks": [
+    {
+      "id": "classic",
+      "name": { "zh": "猫与鼠之歌说明书", "en": "Song of Cat and Mouse" },
+      "sub": { "zh": "TAROT GUIDE", "en": "TAROT GUIDE" },
+      "cover": "🌙"
+    }
+  ]
+}

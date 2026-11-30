@@ -1,0 +1,137 @@
+[
+  {
+    id:'major-00', number:0, arcana:'major', icon:'🐭',
+    name:{zh:'愚人',en:'The Fool'},
+    summary:{zh:'愚人象征一段旅程的起点。',en:'The Fool symbolizes the starting point of a journey.'},
+    element:{zh:'风',en:'Air'},
+    astrology:{zh:'天王星',en:'Uranus'},
+    coreSymbols:{zh:['开端','天真','冒险','自由','潜力'],en:['Beginnings','Innocence','Adventure','Freedom','Potential']},
+    description:{
+      zh:'他尚未知道前方会发生什么，却愿意迈出第一步。他代表对未知的好奇、行动的勇气，以及暂时放下既有经验后，对世界保持开放的状态。愚人既可以是勇敢，也可以是鲁莽；既意味着自由，也可能意味着缺乏责任。他提醒我们：每一次出发都包含未知，而真正重要的，是我们如何踏出第一步。',
+      en:'He does not yet know what lies ahead, yet he is willing to take the first step. He represents curiosity about the unknown, the courage to act, and the openness to the world that comes from temporarily setting aside past experience. The Fool can be brave or reckless; he can mean freedom or a lack of responsibility. He reminds us that every departure contains the unknown, and what truly matters is how we take that first step.'
+    },
+    visual:{
+      intro:{
+        zh:'愚人是整副塔罗的起点。它并不是一个已经知道答案的人，而是一个还不知道自己会走向哪里，却依然愿意出发的人。这张牌没有强调传统愚人牌中“即将坠落”的危险感，而是描绘了一只小老鼠举着火把，走进一片茂密的森林，即便对前路一无所知。',
+        en:'The Fool is the starting point of the entire tarot deck. It is not someone who already knows the answers, but someone who does not yet know where they are going and is still willing to set out. This card does not emphasize the "about to fall" sense of danger found in traditional Fool cards. Instead, it depicts a little mouse holding a torch and walking into a dense forest, knowing nothing about the road ahead.'
+      },
+      items:[
+        {title:{zh:'举着火把的小老鼠：带着微小的勇气出发',en:'The Little Mouse with a Torch: Setting Out with Tiny Courage'},
+         text:{zh:'老鼠并不强大，但它手中的火把却亮得很明显。这盏火不是照亮整片森林的巨大光源，它只能照亮眼前的一小段路。有时候，我们拥有的勇气也就是这么一点点——只够照亮下一步。但下一步已经足够让旅程开始。',
+               en:'The mouse is not powerful, but the torch in its hand shines clearly. This flame is not a great light that illuminates the whole forest—it can only light a short stretch of the path ahead. Sometimes the courage we have is just this much: enough only to light the next step. But the next step is already enough to begin the journey.'}},
+        {title:{zh:'身后的猫咪眼睛：未知中的注视与陪伴',en:"The Cat's Eyes Behind: A Gaze and Companionship in the Unknown"},
+         text:{zh:'这双眼睛看起来像是某种未知的存在，也像是小老鼠身后始终存在的目光。我没有让这双眼睛成为单纯的“危险”，因为对于愚人来说，未知本身就不只有危险。它可能是命运，也可能是机遇；可能是阻碍，也可能是从未见过的新世界。',
+               en:'These eyes seem like some unknown presence, or like a gaze that always lingers behind the little mouse. I did not make these eyes a simple "danger," because for the Fool, the unknown itself is not only dangerous. It may be fate, or opportunity; it may be an obstacle, or a new world never seen before.'}},
+        {title:{zh:'脚下的巨大猫爪：未知之下仍然存在的承托',en:'The Giant Cat Paw Beneath: A Support That Exists Beneath the Unknown'},
+         text:{zh:'一只渺小的老鼠，踩在一只远远大于自己的猫爪之上。这既对应了传统愚人牌中“悬于未知边缘”的感觉，也改变了它的落点。',
+               en:"A tiny mouse stands on a cat's paw far larger than itself. This corresponds to the traditional Fool's sense of 'hanging at the edge of the unknown,' while also changing where it lands."}}
+      ],
+      summary:{
+        zh:'愚人不单是一个盲目向前的人，而更像是一个仍然保留着好奇心的人。他没有地图，没有答案，也不知道森林尽头是什么，却仍然举起手里的火把不断前进。',
+        en:'The Fool is not simply a person who moves forward blindly, but rather someone who still retains curiosity. He has no map, no answers, and does not know what lies at the end of the forest, yet he still raises the torch in his hand and keeps moving forward.'
+      }
+    },
+    upright:{
+      keywords:{zh:['新的开始','自由奔放','拥抱未知','充满潜力','天真无畏','跟随内心','冒险'],en:['New Beginnings','Free-spirited','Embracing the Unknown','Full of Potential','Innocent & Fearless','Following the Heart','Adventure']},
+      meaning:{zh:'正位时，愚人鼓励你放下对结果的执念，带着好奇心迈出第一步。此刻你不需要完整的答案，只需要一点愿意开始的勇气。',en:'In the upright position, the Fool encourages you to let go of fixation on outcomes and take the first step with curiosity. You do not need complete answers right now—only a little courage to begin.'},
+      advice:{zh:'允许自己不知道。把注意力放在下一步，而不是整条路。',en:'Allow yourself not to know. Focus on the next step, not the whole road.'},
+      placeholder:true
+    },
+    reversed:{
+      keywords:{zh:['鲁莽','冲动','逃避责任','缺乏计划','错误判断','不稳定','错失机会'],en:['Recklessness','Impulsiveness','Evading Responsibility','Lack of Planning','Poor Judgment','Instability','Missed Opportunities']},
+      meaning:{zh:'逆位时，愚人提醒你检查：这份“出发”是出于自由，还是出于逃避？冲动与无计划可能让冒险变成风险。',en:'In the reversed position, the Fool asks you to check: is this departure born of freedom, or of avoidance? Impulsiveness and lack of planning can turn adventure into risk.'},
+      advice:{zh:'暂停一下，给冲动留出思考的空间。补上缺失的计划，再出发。',en:'Pause for a moment and give impulsiveness room for thought. Fill in the missing plan, then set out again.'},
+      placeholder:true
+    }
+  },
+  {
+    id:'major-01', number:1, arcana:'major', icon:'🎩',
+    name:{zh:'魔术师',en:'The Magician'},
+    summary:{zh:'魔术师象征将想法转化为现实的能力。',en:'The Magician symbolizes the ability to turn ideas into reality.'},
+    element:{zh:'水星',en:'Mercury'},
+    astrology:{zh:'水星',en:'Mercury'},
+    coreSymbols:{zh:['创造','行动','意志','资源','表达'],en:['Creation','Action','Will','Resources','Expression']},
+    description:{
+      zh:'他拥有资源、知识与行动力，也拥有改变现状的意志。这是一张关于“我可以做什么”的牌。',
+      en:'He possesses resources, knowledge, and the power to act, as well as the will to change his circumstances. This is a card about "what I can do."'
+    },
+    visual:{
+      intro:{
+        zh:'如果说愚人代表“我愿意出发”，那么魔术师代表的，就是我开始发现自己能够创造些什么。我不想把这种力量表现成一种高高在上的控制，而是更愿意把它理解成一种轻盈的创造力。灵感来了，就伸手接住；想做什么，就试着做出来。真正的力量不一定来自控制一切，而可能来自于你开始意识到：自己手里其实已经拥有了很多东西。',
+        en:'If the Fool represents "I am willing to set out," then the Magician represents the moment I begin to discover that I can create something. I do not want to portray this power as some lofty control, but rather as a light, playful creativity. When inspiration comes, reach out and catch it; when you want to make something, try to make it. True power does not necessarily come from controlling everything—it may come from realizing that you already hold many things in your hands.'
+      },
+      items:[
+        {title:{zh:'白猫魔术师：意识与创造力',en:'The White Cat Magician: Consciousness and Creativity'},
+         text:{zh:'画面中央的白猫，是这张牌的核心。它穿着魔术师的服装，手中握着象征魔法与创造的道具。它不是一个正在命令世界服从自己的人，而更像一个正在与周围事物发生回应的创造者。魔术师的力量并不是凭空产生奇迹。而是发现自己已经拥有材料，然后知道怎样使用它们。',
+               en:"The white cat at the center of the image is the core of this card. Dressed as a magician and holding props that symbolize magic and creation, it is not someone commanding the world to obey, but rather a creator responding to the things around it. The Magician's power does not produce miracles out of thin air. It is about discovering that you already have the materials, and then knowing how to use them."}},
+        {title:{zh:'魔术师的帽子与魔法道具：把想象变成现实',en:"The Magician's Hat and Props: Turning Imagination into Reality"},
+         text:{zh:'画面里的魔术元素带着一种童话般的轻盈感。它们并不是严肃的神秘学仪式，而更像孩子手里的魔法游戏。一支笔、一点灵感、一件随手做出来的小东西，都可能成为改变现实的开始。',
+               en:'The magical elements in the image carry a fairy-tale lightness. They are not serious occult rituals, but more like the magic games of a child. A pen, a spark of inspiration, a small thing made casually—any of these can become the beginning of changing reality.'}},
+        {title:{zh:'环绕的小老鼠：灵感、可能性与被唤醒的生命力',en:'The Surrounding Little Mice: Inspiration, Possibility, and Awakened Vitality'},
+         text:{zh:'围绕魔术师出现的小老鼠，让原本属于“魔法”的场景变得更加有生命感。它们不是被魔术师操纵的对象，而像是一群被创造力吸引而来的灵感。轻盈、活泼、不断移动……就像脑海中突然冒出来的想法。',
+               en:"The little mice around the Magician bring life to what was originally a scene of 'magic.' They are not objects manipulated by the Magician, but rather a group of inspirations drawn in by creativity. Light, lively, constantly moving… just like thoughts that suddenly pop into your mind."}}
+      ],
+      summary:{
+        zh:'创造力最迷人的地方，就是它可以让一件原本不存在的东西突然出现。而魔术师，则是愿意相信“我手里的这些东西，也许真的可以变成些什么”的人。',
+        en:'The most enchanting thing about creativity is that it can make something that did not exist suddenly appear. And the Magician is someone willing to believe: "These things in my hands might really become something."'
+      }
+    },
+    upright:{
+      keywords:{zh:['创造力','行动力','资源','沟通','技巧','主动性','实现'],en:['Creativity','Action','Resources','Communication','Skill','Initiative','Manifestation']},
+      meaning:{zh:'正位时，魔术师提示你已经拥有实现目标所需的资源与能力。关键在于主动整合、清晰表达、付诸行动。',en:'In the upright position, the Magician suggests that you already possess the resources and abilities needed to achieve your goal. The key is to actively integrate, express clearly, and take action.'},
+      advice:{zh:'盘点你手里的“材料”，然后开始用它们。',en:'Take stock of the "materials" in your hands, then start using them.'},
+      placeholder:true
+    },
+    reversed:{
+      keywords:{zh:['操纵','欺骗','投机','资源浪费','自负','缺乏行动','才能被滥用'],en:['Manipulation','Deception','Opportunism','Wasted Resources','Arrogance','Lack of Action','Misused Talent']},
+      meaning:{zh:'逆位时，魔术师提醒你警惕能力被误用——操纵、欺瞒、或把才华浪费在错误的方向上。也可能意味着你迟迟没有行动。',en:'In the reversed position, the Magician warns against misused ability—manipulation, deception, or wasting talent in the wrong direction. It may also mean you have been slow to act.'},
+      advice:{zh:'检查你的动机与手段是否一致。诚实，是创造力最稳的底座。',en:'Check whether your motives and methods align. Honesty is the steadiest foundation for creativity.'},
+      placeholder:true
+    }
+  },
+  {
+    id:'major-02', number:2, arcana:'major', icon:'🌙',
+    name:{zh:'女祭司',en:'The High Priestess'},
+    summary:{zh:'女祭司象征隐藏在表象之下的知识。',en:'The High Priestess symbolizes knowledge hidden beneath the surface.'},
+    element:{zh:'水',en:'Water'},
+    astrology:{zh:'月亮',en:'Moon'},
+    coreSymbols:{zh:['直觉','潜意识','秘密','内在智慧','等待'],en:['Intuition','Subconscious','Secrets','Inner Wisdom','Waiting']},
+    description:{
+      zh:'她代表直觉、潜意识、秘密与尚未被说出口的答案。',
+      en:'She represents intuition, the subconscious, secrets, and answers not yet spoken aloud.'
+    },
+    visual:{
+      intro:{
+        zh:'女祭司是一张向内的牌。她不急着解释，也不急着行动。她更像是一个知道答案存在，却愿意先安静下来聆听的人。因此，我没有让她成为传统意义上威严、神秘而不可接近的女性形象，而是让一只白猫坐在月亮之上，垂下眼睛，怀抱着一只正在月光中小憩的小老鼠。我想表达的智慧，不是直接的知识。而是一种能够听见自己内心声音的能力。',
+        en:'The High Priestess is an inward-facing card. She is not in a hurry to explain, nor in a hurry to act. She is more like someone who knows the answer exists but is willing to be quiet and listen first. Therefore, I did not make her the traditionally majestic, mysterious, and unapproachable female figure. Instead, I let a white cat sit upon the moon, lowering her eyes, cradling a little mouse dozing in the moonlight. The wisdom I want to express is not direct knowledge, but an ability to hear one\'s own inner voice.'
+      },
+      items:[
+        {title:{zh:'环绕的月亮：直觉与潜意识',en:'The Surrounding Moon: Intuition and the Subconscious'},
+         text:{zh:'月亮环绕着白猫。它不断变化，也不断重复。月亮本身就不是永恒不变的，它有盈有亏，有出现，也有消失。所以它很适合女祭司。真正的内在感受也并不总是清晰的。它们有时强烈，有时微弱，有时甚至无法被语言准确描述。但它们一直在那里。',
+               en:'The moon circles the white cat. It constantly changes and constantly repeats. The moon itself is not eternal or unchanging—it waxes and wanes, appears and disappears. So it suits the High Priestess well. True inner feelings are not always clear either. Sometimes they are strong, sometimes faint, sometimes impossible to describe accurately in words. But they are always there.'}},
+        {title:{zh:'垂眸的白猫：向内聆听',en:'The White Cat with Lowered Eyes: Listening Inward'},
+         text:{zh:'白猫闭着眼睛。它不是看不见，而是选择暂时不看外界。当一个人不断依靠外界的声音做判断时，反而很容易听不见自己。所以女祭司选择闭上眼睛，暂时把世界放远一点，转而听一听自己真正的感受。',
+               en:'The white cat closes her eyes. It is not that she cannot see, but that she chooses not to look at the outside world for now. When a person constantly relies on external voices to make judgments, it becomes easy to stop hearing themselves. So the High Priestess chooses to close her eyes, to put the world a little farther away for a while, and instead listen to what she truly feels.'}},
+        {title:{zh:'月光里的小老鼠：被温柔保护的内在部分',en:'The Little Mouse in the Moonlight: The Inner Part Protected with Tenderness'},
+         text:{zh:'白猫怀中的小老鼠，是这张牌里很重要的存在。它可以代表尚未成熟的自己，也可以代表那些容易被忽略的感受。女祭司并没有要求它立刻成长，只是把它抱在怀里。因为有些东西，在真正理解之前，首先需要被允许存在。',
+               en:"The little mouse in the white cat's arms is a very important presence in this card. It can represent a self not yet mature, or feelings that are easily overlooked. The High Priestess does not demand that it grow immediately; she simply holds it in her arms. Because some things, before they can truly be understood, first need to be allowed to exist."}}
+      ],
+      summary:{
+        zh:'有些直觉没有证据，有些感受没有名字，有些事情暂时无法解释……但在因此迷茫的时候，请不必着急。有时候，先安静下来，答案才会慢慢浮现。',
+        en:'Some intuitions have no evidence, some feelings have no names, some things cannot be explained for the time being… But when you feel lost because of this, there is no need to rush. Sometimes, only after you become quiet do the answers slowly surface.'
+      }
+    },
+    upright:{
+      keywords:{zh:['直觉','秘密','内在智慧','潜意识','等待','观察'],en:['Intuition','Secrets','Inner Wisdom','Subconscious','Waiting','Observation']},
+      meaning:{zh:'正位时，女祭司邀请你信任内在的声音。答案可能尚未浮出水面，但它已经在你的直觉里。',en:'In the upright position, the High Priestess invites you to trust your inner voice. The answer may not have surfaced yet, but it is already in your intuition.'},
+      advice:{zh:'给自己留出安静的时间。观察，而不是急于解释。',en:'Make quiet time for yourself. Observe rather than rush to explain.'},
+      placeholder:true
+    },
+    reversed:{
+      keywords:{zh:['直觉受阻','秘密曝光','信息不足','自我欺骗','压抑','冷漠'],en:['Blocked Intuition','Secrets Exposed','Insufficient Information','Self-Deception','Suppression','Coldness']},
+      meaning:{zh:'逆位时，女祭司提醒你可能在忽视直觉，或信息尚不完整。也可能是某些秘密即将浮出水面。',en:'In the reversed position, the High Priestess suggests you may be ignoring your intuition, or that information is still incomplete. It may also mean certain secrets are about to surface.'},
+      advice:{zh:'检查你是否有意回避内心的感受。诚实面对自己，再向外看。',en:'Check whether you are deliberately avoiding your inner feelings. Be honest with yourself before looking outward.'},
+      placeholder:true
+    }
+  }
+]
