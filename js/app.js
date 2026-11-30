@@ -44,22 +44,19 @@ const t = obj => obj[LANG];
 const $ = sel => document.querySelector(sel);
 const app = $('#app');
 
-// 初始化加载数据
 async function init(){
   try {
     const deckRes = await fetch('data/decks.json');
     DECKS_DATA = await deckRes.json();
     const cardRes = await fetch('data/cards.json');
     CARDS_DATA = await cardRes.json();
-    
     render();
   } catch (err) {
-    console.error("数据加载失败，请确保通过本地服务器或线上环境打开网页", err);
-    app.innerHTML = `<div style="text-align:center;padding:50px;color:#fff;">数据加载失败。请勿直接双击 HTML 文件，需通过本地服务器或线上环境访问。</div>`;
+    console.error("数据加载失败", err);
+    app.innerHTML = `<div style="text-align:center;padding:50px;color:#fff;">数据加载失败。</div>`;
   }
 }
 
-// 音乐播放逻辑
 let musicOn = false;
 let audio = new Audio('assets/music/bgm.mp3');
 audio.loop = true;
@@ -149,8 +146,11 @@ function renderList(catId){
         <div class="mini" data-id="${c.id}" style="animation-delay:${i*0.06}s"
              onclick="go('deck/classic/card/${c.id}')">
           <div class="mini-face">
-            <div class="mini-num">${c.number}</div>
-            <div class="mini-sym">${c.icon}</div>
+            ${c.image ? 
+              `<img src="${c.image}" alt="${t(c.name)}" style="width:100%;height:100%;object-fit:cover;position:absolute;inset:0;z-index:1;border-radius:8px;">` : 
+              `<div class="mini-num" style="position:relative;z-index:2">${c.number}</div>
+               <div class="mini-sym" style="position:relative;z-index:2">${c.icon}</div>`
+            }
           </div>
           <div class="mini-name">${t(c.name)}</div>
           <div class="mini-sum">${t(c.summary)}</div>
@@ -196,11 +196,13 @@ function renderDetail(id){
       </div>
       <div class="stage">
         <div class="big-card ${REVERSED?'reversed':''}" id="bigCard" onclick="flipCard()">
-          <div class="big-inner">
-            <div class="big-num">${c.number}</div>
-            <div class="big-sym">${c.icon}</div>
-            <div class="big-name">${t(c.name)}</div>
-            <div class="big-hint">${REVERSED?UI.flipHintRev[LANG]:UI.flipHint[LANG]}</div>
+          <div class="big-inner" style="${c.image ? 'padding:0;' : ''}">
+            ${c.image ? 
+              `<img src="${c.image}" alt="${t(c.name)}" style="width:100%;height:100%;object-fit:cover;position:absolute;inset:0;border-radius:15px;z-index:1;">` : 
+              `<div class="big-num" style="position:relative;z-index:2">${c.number}</div>
+               <div class="big-sym" style="position:relative;z-index:2">${c.icon}</div>
+               <div class="big-name" style="position:relative;z-index:2">${t(c.name)}</div>`
+            }
           </div>
         </div>
       </div>
@@ -332,5 +334,4 @@ $('#musicBtn').addEventListener('click', ()=>{
 $('#searchBtn').addEventListener('click', doSearch);
 $('#searchInput').addEventListener('keydown', e=>{ if(e.key==='Enter') doSearch(); });
 
-// 启动
 init();
